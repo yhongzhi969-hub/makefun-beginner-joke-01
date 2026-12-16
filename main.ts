@@ -3,6 +3,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// The whole entry is this one line: a breakup talk with a houseplant,
+// where the plant walks away with the apartment's best corner.
 const line =
   "I told my houseplant I needed space, and now it has more sunlight, better soil, and custody of the good corner.";
 
